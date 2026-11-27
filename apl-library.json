@@ -1,0 +1,30 @@
+{
+  "name": "utiltools",
+  "version": "1.0.0",
+  "title": "مكتبة utiltools للغة APL",
+  "description": "كلمات عربية للغة APL تلف aiohttp, anydoc, croniter, dateutil, distro, fire, nemo_relay, packaging, psutil, pytz, tqdm, watchfiles, websockets.",
+  "entry": "utiltools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiohttp",
+    "anydoc",
+    "croniter",
+    "dateutil",
+    "distro",
+    "fire",
+    "nemo_relay",
+    "packaging",
+    "psutil",
+    "pytz",
+    "tqdm",
+    "watchfiles",
+    "websockets"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "utiltools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-utiltools"
+}
