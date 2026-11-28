@@ -7,7 +7,7 @@ import re
 
 UTIL_FUNCS = {
     "ABC_قابل_للاستدعاء": "nemo_relay.AbcCallable",
-    "D": "websockets.http11.d",
+    "أداة_D": "websockets.http11.d",
     "HTTP_وكيل_اتصال": "websockets.asyncio.client.HTTPProxyConnection",
     "PID_موجود": "psutil.pid_exists",
     "POSIX_أنبوب": "tqdm.cli.posix_pipe",
@@ -815,16 +815,16 @@ UTIL_PROPS = {
 }
 
 UTIL_CONSTS = {
-    "F": "websockets.sync.client.F",
+    "أداة_F": "websockets.sync.client.F",
     "HTTP_11_ويب_سوكت_إصدار": "websockets.http11.websockets_version",
     "I_تقدّم": "tqdm.notebook.IProgress",
-    "POSIX": "psutil.POSIX",
-    "W": "dateutil.relativedelta.WE",
-    "bsd": "psutil.BSD",
+    "أداة_POSIX": "psutil.POSIX",
+    "أداة_W": "dateutil.relativedelta.WE",
+    "أداة_bsd": "psutil.BSD",
     "unicode_حرفي": "dateutil.utils.unicode_literals",
-    "utc": "dateutil.tz.UTC",
-    "utc_2": "pytz.UTC",
-    "utc_3": "pytz.utc",
+    "أداة_utc": "dateutil.tz.UTC",
+    "أداة_utc_2": "pytz.UTC",
+    "أداة_utc_3": "pytz.utc",
     "أخير_2": "packaging.specifiers.Final",
     "أداة_تنفيذ_سياق_أداة_اسم": "nemo_relay.ToolExecutionContext.tool_name",
     "أداة_تنفيذ_سياق_أداة_نداء_معرف": "nemo_relay.ToolExecutionContext.tool_call_id",
