@@ -19,7 +19,7 @@
 المكتبة بتلف حزمة Python اسمها aiohttp، anydoc، croniter، dateutil، distro، fire، nemo_relay، packaging، psutil، pytz، tqdm، watchfiles، websockets، فلازم تكون متسطبة:
 
 ```
-pip install aiohttp anydoc croniter python-dateutil distro fire nemo_relay packaging psutil pytz tqdm watchfiles websockets
+pip install aiohttp croniter distro fire firecrawl-anydoc nemo-relay packaging psutil python-dateutil pytz tqdm watchfiles websockets
 ```
 
 ## الكلمات اللي بتضيفها
