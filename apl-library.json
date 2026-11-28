@@ -10,7 +10,7 @@
     "aiohttp",
     "anydoc",
     "croniter",
-    "dateutil",
+    "python-dateutil",
     "distro",
     "fire",
     "nemo_relay",
