@@ -27,7 +27,7 @@ pip install aiohttp croniter distro fire firecrawl-anydoc nemo-relay packaging p
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
 | `ABC_قابل_للاستدعاء` | `nemo_relay.AbcCallable` | دالة |
-| `D` | `websockets.http11.d` | دالة |
+| `أداة_D` | `websockets.http11.d` | دالة |
 | `HTTP_وكيل_اتصال` | `websockets.asyncio.client.HTTPProxyConnection` | دالة |
 | `PID_موجود` | `psutil.pid_exists` | دالة |
 | `POSIX_أنبوب` | `tqdm.cli.posix_pipe` | دالة |
