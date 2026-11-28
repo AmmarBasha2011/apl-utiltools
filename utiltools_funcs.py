@@ -1459,3 +1459,13 @@ def UTIL_SUBSTITUTE(text):
     if not text:
         return text
     return _UTIL_TOKEN.sub(_util_replace, text)
+
+
+# الـregistry بيدوّر على الكلمات باسم المكتبة الكامل (UTILTOOLS_) بينما الجداول
+# هنا اتولّدت بالبادئة القصيرة UTIL_. السطور دي بتخلّي الاتنين يشتغلوا.
+UTILTOOLS_SUBSTITUTE = UTIL_SUBSTITUTE
+UTILTOOLS_FUNCS = UTIL_FUNCS
+UTILTOOLS_METHODS = UTIL_METHODS
+UTILTOOLS_PROPS = UTIL_PROPS
+UTILTOOLS_CONSTS = UTIL_CONSTS
+UTILTOOLS_HELP = UTIL_HELP
