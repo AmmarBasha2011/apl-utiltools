@@ -137,7 +137,6 @@ pip install aiohttp croniter distro fire firecrawl-anydoc nemo-relay packaging p
 | `حلل_رمز` | `websockets.headers.parse_token` | دالة |
 | `حلل_قائمة` | `websockets.headers.parse_list` | دالة |
 | `حلل_مقتبس_نص` | `websockets.headers.parse_quoted_string` | دالة |
-| `حلل_مورد_معرّف` | `websockets.parse_uri` | دالة |
 | `حلل_نهاية` | `websockets.headers.parse_end` | دالة |
 | `حمولة_أكثر_من_كبير` | `websockets.PayloadTooBig` | دالة |
 | `حوّل_خطأ` | `anydoc.ConvertError` | دالة |
@@ -301,14 +300,10 @@ pip install aiohttp croniter distro fire firecrawl-anydoc nemo-relay packaging p
 | `ويب_سوكت_قديم_خادم_بناء_استجابة` | `websockets.legacy.server.build_response` | دالة |
 | `ويب_سوكت_قديم_خادم_فحص_اطلب` | `websockets.legacy.server.check_request` | دالة |
 | `ويب_سوكت_قديم_عميل_بناء_اطلب` | `websockets.legacy.client.build_request` | دالة |
-| `ويب_سوكت_مورد_معرّف_احصل_وكيل` | `websockets.uri.get_proxy` | دالة |
-| `ويب_سوكت_مورد_معرّف_حلل_وكيل` | `websockets.uri.parse_proxy` | دالة |
-| `ويب_سوكت_مورد_معرّف_وكيل` | `websockets.uri.Proxy` | دالة |
 | `ويب_سوكت_وكيل_خطأ` | `websockets.ProxyError` | دالة |
 | `ويب_مقبس_خادم` | `websockets.WebSocketServer` | دالة |
 | `ويب_مقبس_شائع_بروتوكول` | `websockets.WebSocketCommonProtocol` | دالة |
 | `ويب_مقبس_عميل_بروتوكول` | `websockets.WebSocketClientProtocol` | دالة |
-| `ويب_مقبس_مورد_معرّف` | `websockets.WebSocketURI` | دالة |
 | `يحتاج_مُخصّص_وصف` | `fire.custom_descriptions.NeedsCustomDescription` | دالة |
 | `يدعم_مفاتيح_و_احصل_عنصر` | `websockets.datastructures.SupportsKeysAndGetItem` | دالة |
 | `يوم_الأسبوع_أساس` | `dateutil.rrule.weekdaybase` | دالة |
